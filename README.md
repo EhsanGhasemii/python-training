@@ -15,6 +15,34 @@ inputString = "123"
 inputInteger = int(inputString)
 ```
 
+### 3. Recursive functions in python
+
+```python
+def decrementNumbers(n): 
+
+    if (n == 0):
+        return
+    print(n)
+    decrementNumbers(n-1)
+
+def GCD(a, b): 
+
+    a = abs(a)
+    b = abs(b)
+
+    
+    if (a == b): 
+        return a
+    
+    elif (a > b): 
+        return GCD(a - b, b)
+    
+    elif (b > a): 
+        return GCD(b - a, a)
+
+    
+```
+
 
 
 ## Git commands
