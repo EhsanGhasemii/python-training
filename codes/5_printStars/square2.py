@@ -15,11 +15,6 @@ for i in range(n-4):
 
        
 
-
-
-
-
-
 for i in range(n):
     print("*",end="")
 print("")
